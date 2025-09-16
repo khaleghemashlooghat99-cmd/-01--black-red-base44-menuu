@@ -1,6 +1,5 @@
-import React from "react";
 import { Link } from "react-router-dom";
-//import { createPageUrl } from "@/utils";
+import { createPageUrl } from "./utils";
 import { Pizza, Coffee, Beef, IceCream, Cookie, Salad } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -61,7 +60,7 @@ const categories = [
   }
 ];
 
-export default function Menu() {
+export default function App() {
   return (
     <div className="pb-8">
       {/* Hero Banner */}
@@ -94,7 +93,7 @@ export default function Menu() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.1 }}
             >
-              <Link to={createPageUrl(`Category?category=${category.category}`)}>
+              <Link to={createPageUrl(`/category`, { category: category.category })}>
                 <div className={`${category.bgColor} rounded-xl p-4 border border-gray-700 shadow-lg shadow-black/20 hover:border-red-600 transition-all duration-300 transform hover:scale-105`}>
                   <div className={`w-12 h-12 rounded-full bg-gradient-to-r ${category.color} flex items-center justify-center mb-3 mx-auto`}>
                     <category.icon className="w-6 h-6 text-white" />

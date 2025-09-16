@@ -1,6 +1,5 @@
-import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { createPageUrl } from "@/utils";
+import { createPageUrl } from "./utils";
 import { Coffee, Instagram, Youtube, Facebook } from "lucide-react";
 
 export default function Layout({ children, currentPageName }) {

@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { createPageUrl } from "@/utils";
-import { MenuItem } from "@/entities/MenuItem";
+import { createPageUrl } from "./utils";
+import { MenuItem } from "./api";
 import { Star, Clock, ArrowLeft } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -160,7 +160,7 @@ export default function Category() {
 
       {/* Small Floating Back Button */}
       <Link 
-        to={createPageUrl("Menu")}
+        to={createPageUrl("/")}
         className="fixed bottom-6 left-6 p-3 rounded-full bg-red-700 text-white hover:bg-red-800 transition-all duration-200 transform hover:scale-110 shadow-lg shadow-red-900/30 z-40"
       >
         <ArrowLeft className="w-5 h-5" />

@@ -1,0 +1,51 @@
+{
+  "name": "MenuItem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the menu item"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the menu item"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price of the menu item"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "pizza",
+        "coffee",
+        "burgers",
+        "milkshakes",
+        "desserts",
+        "salads"
+      ],
+      "description": "Category of the menu item"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Image URL for the menu item"
+    },
+    "is_popular": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether this item is popular/featured"
+    },
+    "ingredients": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of ingredients"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}

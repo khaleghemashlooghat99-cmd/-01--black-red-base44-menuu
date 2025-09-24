@@ -64,10 +64,10 @@ export default function Layout({ children, currentPageName }) {
         <div className="max-w-md mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-3 text-red-400">
             <Coffee className="w-5 h-5" />
-            <span className="font-semibold">Cafe Delight</span>
+            <span className="font-semibold">Cafe Bazimoon</span>
           </div>
           <p className="text-sm text-gray-500 mb-4">
-            Serving the finest coffee and delicious meals since 2020
+            اولین و بهترین کافه بازی قم 
           </p>
           <div className="flex justify-center gap-4">
             <a href="https://instagram.com" className="text-gray-400 hover:text-red-400 transition-colors">

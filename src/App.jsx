@@ -7,56 +7,62 @@ const categories = [
   {
     name: "Pizza",
     icon: Pizza,
+    translated: "پیتزامون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "pizza",
-    description: "Wood-fired artisan pizzas"
+    description: "یه اسلایس داغ و تنوری"
   },
   {
     name: "Coffee",
     icon: Coffee,
+    translated: "قهوه‌مون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "coffee",
-    description: "Premium coffee blends"
+    description: "یه فنجون انرژی با عطر خاص"
   },
   {
     name: "Burgers",
     icon: Beef,
+    translated: "برگرمون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "burgers",
-    description: "Gourmet burger creations"
+    description: "اینارو تا نخوری نمیفهمی"
   },
   {
     name: "Milkshakes",
     icon: IceCream,
+    translated: "میلک‌شیکمون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "milkshakes",
-    description: "Creamy delicious shakes"
+    description: "یه لیوان پر از خنکی و خوشمزگی"
   },
   {
     name: "Desserts",
     icon: Cookie,
+    translated: "پیش غذامون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "desserts",
-    description: "Sweet treats & pastries"
+    description: "قبل غذا بزن شارژ شی"
   },
   {
     name: "Salads",
     icon: Salad,
+    translated: "سالادمون",
     color: "from-red-600 to-red-800",
     bgColor: "bg-gray-800",
     textColor: "text-red-400",
     category: "salads",
-    description: "Fresh & healthy options"
+    description: "سبز، سالم و خوشمزه"
   }
 ];
 
@@ -99,7 +105,7 @@ export default function App() {
                     <category.icon className="w-6 h-6 text-white" />
                   </div>
                   <h4 className={`font-semibold ${category.textColor} text-center mb-1`}>
-                    {category.name}
+                    {category.translated}
                   </h4>
                   <p className="text-xs text-gray-400 text-center leading-relaxed">
                     {category.description}
@@ -114,8 +120,8 @@ export default function App() {
       {/* Special Offers Banner */}
       <div className="mx-4 mt-6 bg-gray-800 rounded-xl p-4 border border-red-800/50">
         <div className="text-center">
-          <h4 className="font-bold text-red-400 mb-1">Today's Special</h4>
-          <p className="text-sm text-gray-300 mb-2">Buy any coffee + get 20% off on desserts</p>
+        <h4 className="font-bold text-red-400 mb-1">Today's Special</h4>
+          <p className="text-sm text-gray-300 mb-2">هزینه بردگیم و فوتبال دستی به ازای هر نفر ساعتی 50 هزار تومان است</p>
           <div className="inline-block bg-red-700 text-white px-3 py-1 rounded-full text-xs font-medium">
             Limited Time Offer
           </div>

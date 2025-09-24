@@ -67,14 +67,14 @@ export default function App() {
       <div className="relative h-48 bg-gradient-to-r from-gray-900 via-black to-red-900 overflow-hidden">
         <div className="absolute inset-0 bg-black/40" />
         <img 
-          src="https://images.unsplash.com/photo-1511920183276-542a273b353f?w=800&q=80" 
+          src="/public/cafe.jpg" 
           alt="Cafe interior" 
           className="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-40"
         />
         <div className="relative z-10 h-full flex items-center justify-center text-center px-4">
           <div className="text-white">
-            <h2 className="text-2xl font-bold mb-2">Welcome to Cafe Delight</h2>
-            <p className="text-gray-300 text-sm">Discover our delicious menu crafted with love</p>
+            <h2 className="text-2xl font-bold mb-2">😇به بازیمون خوش اومدین</h2>
+            <p className="text-gray-300 text-sm">منوی خوشمزه‌مون که با عشق براتون ترتیب داده شده اینجاست</p>
           </div>
         </div>
       </div>

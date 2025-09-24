@@ -13,12 +13,12 @@ export default function Layout({ children, currentPageName }) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 bg-gradient-to-r from-red-600 to-red-800 rounded-full flex items-center justify-center">
+                <div className="w-9 h-9 bg-gradient-to-r from-red-600 to-red-800 rounded-full flex items-center justify-center">
                   <Coffee className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <h1 className="text-lg font-bold text-gray-100">Cafe Delight</h1>
-                  <p className="text-xs text-gray-400">Authentic flavors</p>
+                  <h1 className="text-lg font-bold text-gray-100">کافه بازیمون</h1>
+                  <p className="text-xs text-gray-400">طعم‌های اصیل</p>
                 </div>
               </div>
             </div>
